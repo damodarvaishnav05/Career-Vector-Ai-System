@@ -1,0 +1,43 @@
+{
+  "programming_languages": [
+    "python", "java", "javascript", "typescript", "c++", "c#", "go", "golang", "rust",
+    "ruby", "php", "swift", "kotlin", "scala", "r", "matlab", "perl", "shell", "bash",
+    "powershell", "sql", "html", "css", "dart", "objective-c", "lua", "haskell", "elixir"
+  ],
+  "frameworks_libraries": [
+    "react", "angular", "vue", "vue.js", "next.js", "nextjs", "node.js", "nodejs", "express",
+    "django", "flask", "fastapi", "spring", "spring boot", "springboot", ".net", "asp.net",
+    "laravel", "rails", "ruby on rails", "tensorflow", "pytorch", "keras", "scikit-learn",
+    "sklearn", "pandas", "numpy", "spark", "pyspark", "hadoop", "kafka", "redis", "celery",
+    "graphql", "rest api", "restful", "microservices", "docker", "kubernetes", "k8s",
+    "terraform", "ansible", "jenkins", "gitlab ci", "github actions", "aws", "azure", "gcp",
+    "google cloud", "serverless", "lambda", "ec2", "s3", "rds", "dynamodb", "mongodb",
+    "postgresql", "mysql", "sqlite", "oracle", "sql server", "elasticsearch", "snowflake",
+    "databricks", "airflow", "dbt", "tableau", "power bi", "looker", "streamlit", "gradio",
+    "bootstrap", "tailwind", "tailwindcss", "sass", "webpack", "vite", "jest", "pytest",
+    "junit", "selenium", "cypress", "playwright", "opencv", "nlp", "natural language processing",
+    "machine learning", "deep learning", "computer vision", "llm", "large language models",
+    "transformers", "hugging face", "openai", "langchain", "rag", "vector database",
+    "pinecone", "weaviate", "chroma", "mlops", "kubeflow", "mlflow", "ci/cd", "devops",
+    "agile", "scrum", "jira", "confluence", "git", "github", "gitlab", "bitbucket"
+  ],
+  "soft_skills": [
+    "leadership", "communication", "teamwork", "collaboration", "problem solving",
+    "critical thinking", "analytical", "time management", "project management",
+    "presentation", "negotiation", "mentoring", "adaptability", "creativity",
+    "attention to detail", "stakeholder management", "cross-functional", "self-starter",
+    "ownership", "initiative", "interpersonal", "conflict resolution", "decision making"
+  ],
+  "certifications_education": [
+    "bachelor", "master", "phd", "mba", "b.tech", "m.tech", "b.e", "m.e", "bsc", "msc",
+    "aws certified", "azure certified", "gcp certified", "pmp", "scrum master", "csm",
+    "cissp", "comptia", "cka", "ckad", "tensorflow developer", "data science certificate"
+  ],
+  "experience_keywords": [
+    "senior", "lead", "principal", "staff", "architect", "manager", "director", "vp",
+    "junior", "entry level", "mid-level", "intern", "years of experience", "yoe",
+    "full stack", "frontend", "backend", "full-stack", "data engineer", "data scientist",
+    "software engineer", "devops engineer", "cloud engineer", "ml engineer", "ai engineer",
+    "product manager", "business analyst", "qa engineer", "sre", "site reliability"
+  ]
+}

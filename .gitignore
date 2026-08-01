@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+damodar01/
+venv/
+.env
+.streamlit/secrets.toml
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
