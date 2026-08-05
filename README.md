@@ -62,5 +62,4 @@ careervector-ai-system/
 | Education & Certs | 10%    |
 | Soft Skills       | 10%    |
 
-## Streamlit app deployed - 
-https://career-vector-ai-system-nn1.streamlit.app/
+
